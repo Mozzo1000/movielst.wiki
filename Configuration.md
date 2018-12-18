@@ -57,3 +57,9 @@ _default:_ localhost
 Sets the port for the internal dev server.
 
 _default:_ 5000
+
+#### `require_login`
+If the web interface requires a user to be logged in.
+
+_default:_ False   
+_options_: True, False
